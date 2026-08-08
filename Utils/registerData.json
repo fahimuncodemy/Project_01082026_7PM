@@ -1,0 +1,27 @@
+[
+    {
+        "Role": "Blood Bank",
+        "BussName": "Test Business",
+        "Username": "Sebastian12345",
+        "UserEmail": "testsebas@example.com",
+        "UserPass": "password12345"
+    },{
+        "Role": "Blood Bank",
+        "BussName": "Test Business 2",
+        "Username": "Timothy12345",
+        "UserEmail": "testtimothy@example.com",
+        "UserPass": "password12345"
+    },{
+        "Role": "Blood Bank",
+        "BussName": "Test Business 3",
+        "Username": "Nathan12345",
+        "UserEmail": "testnathan@example.com",
+        "UserPass": "password12345"
+    },{
+        "Role": "Blood Bank",
+        "BussName": "Test Business 4",
+        "Username": "Henry12345",
+        "UserEmail": "testhenry@example.com",
+        "UserPass": "password12345"
+    }
+]
